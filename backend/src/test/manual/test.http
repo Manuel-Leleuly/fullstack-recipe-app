@@ -1,0 +1,22 @@
+### create favorites
+POST http://localhost:5001/api/favorites
+Content-Type: application/json
+Accept: application/json
+
+{
+  "userId": "123",
+  "recipeId": "456",
+  "title": "Yummy Chicken",
+  "image": "exampleImage.com",
+  "cookTime": "30 mins",
+  "servings": "3"
+}
+
+### delete a favorite
+DELETE http://localhost:5001/api/favorites/123/76
+Content-Type: application/json
+
+### get all favorites
+GET http://localhost:5001/api/favorites/123
+Content-Type: application/json
+Accept: application/json

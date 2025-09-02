@@ -1,0 +1,5 @@
+export const globalVars = {
+  MEAL_API_BASE_URL: process.env.EXPO_PUBLIC_MEAL_API_BASE_URL ?? "",
+  CLERK_PUBLISHABLE_KEY: process.env.EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY ?? "",
+  BACKEND_API_BASE_URL: process.env.EXPO_PUBLIC_BACKEND_API_BASE_URL ?? "",
+};
